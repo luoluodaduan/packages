@@ -1,3 +1,4 @@
+#
 # Copyright (c) 2018-2026 Nick Peng (pymumu@gmail.com)
 # This is free software, licensed under the GNU General Public License v3.
 #
@@ -21,8 +22,8 @@ PKG_BUILD_PARALLEL:=1
 
 include $(INCLUDE_DIR)/package.mk
 
+MAKE_VARS += VER=$(PKG_VERSION)
 MAKE_PATH:=src
-MAKE_VARS+= VER=$(PKG_VERSION)
 
 define Package/smartdns/default
   SECTION:=net
