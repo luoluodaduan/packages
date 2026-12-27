@@ -22,7 +22,7 @@ USER_CLEANUP=
 . /lib/functions.sh
 
 _get_global_cfg() {
-	config_get auto_update_day_time "$1" "auto_update_day_time" "*"
+	config_get auto_update_day_time "$1" "auto_update_day_time" "6"
 	config_get auto_update_week_time "$1" "auto_update_week_time" "*"
 }
 

@@ -9,7 +9,7 @@ PKG_VERSION:=48.5
 PKG_RELEASE:=1
 
 PKG_SOURCE_PROTO:=git
-PKG_SOURCE_URL:=https://www.github.com/pymumu/smartdns.git
+PKG_SOURCE_URL:=https://www.github.com/smartdns/smartdns.git
 PKG_SOURCE_VERSION:=master
 PKG_MIRROR_HASH:=skip
 
@@ -21,14 +21,14 @@ PKG_BUILD_PARALLEL:=1
 
 include $(INCLUDE_DIR)/package.mk
 
+MAKE_VARS += VER=$(PKG_VERSION)
 MAKE_PATH:=src
-MAKE_VARS+= VER=$(PKG_VERSION)
 
 define Package/smartdns/default
   SECTION:=net
   CATEGORY:=Network
   SUBMENU:=IP Addresses and Names
-  URL:=https://www.github.com/pymumu/smartdns/
+  URL:=https://www.github.com/smartdns/smartdns/
 endef
 
 define Package/smartdns
